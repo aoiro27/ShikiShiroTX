@@ -1,0 +1,402 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		16C4991492B4214EBC226671 /* TXUntenshaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9A7450F3EC7DAC0E7828E3C /* TXUntenshaApp.swift */; };
+		486F92EFAF94DE81F6DF70A9 /* BombEffectView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F19304D1CF9A394287770AA /* BombEffectView.swift */; };
+		48D6B2638FC04F16B84F7F74 /* TrainDriverModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8C65E351BC9CE6C072FB769 /* TrainDriverModel.swift */; };
+		50DCAF97F3C7673E51721103 /* NotchControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03CF021E4EC2B2E13E7E2373 /* NotchControl.swift */; };
+		58C003D53A9424F0D5C91034 /* door.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = CF8392D3F56C3DEB07F9C7E4 /* door.mp3 */; };
+		70B54838B0999CD890F83144 /* Collectible.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9ACE812F669A4433C93D5FF6 /* Collectible.swift */; };
+		740DC4837C1BC83B32B82448 /* videoplayback.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 728361B5FC6186BEBE2886A7 /* videoplayback.mp4 */; };
+		744721CDDB87D6FFDED674DF /* PlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E94DD6C1890A537E5645507C /* PlayerView.swift */; };
+		7764665A09930306433DE7B6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 36B8C0FAD230E3FF5C93D94A /* Assets.xcassets */; };
+		792842DEB425CC3507787E61 /* explosion.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = D40B573FA22FB5DFFF1C6584 /* explosion.mp3 */; };
+		8D77816D9CA545A975785C50 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F48DD59A011635CFFC5DDAF /* ContentView.swift */; };
+		A0E72B73DA16C8BF97787DD0 /* muteki.wav in Resources */ = {isa = PBXBuildFile; fileRef = 475FF8E3D7B465E836FD7758 /* muteki.wav */; };
+		A662514C13647964859ADE4F /* Station.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0A05342FC0BE4C7A6529724 /* Station.swift */; };
+		D4925CC23A8FE26CB3395EE9 /* gearchange.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = B2CF9E9335E8EB67EBBB9DD9 /* gearchange.mp3 */; };
+		D4E10FCA456F1BF750B52E98 /* complete.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 7D508D938ADAFE8139B406E5 /* complete.mp3 */; };
+		EB99C412F46D0670570B05B1 /* SuperSpeedEffectView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6AD8CBD4B2E9028DE6E339A /* SuperSpeedEffectView.swift */; };
+		ED4AF05D8F0488F97279CB14 /* get.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = CEC5655249BD3D455B267FE1 /* get.mp3 */; };
+		F2B56BDB5334C6BBE7ADA7C1 /* ComboDisplayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6335AA2AAFD468E88041BCB0 /* ComboDisplayView.swift */; };
+		FBC82E128D2CAD7A274212B1 /* TreatArrivalSummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55A240ECB7BF3D72A01AE1DD /* TreatArrivalSummaryView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		03CF021E4EC2B2E13E7E2373 /* NotchControl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotchControl.swift; sourceTree = "<group>"; };
+		36B8C0FAD230E3FF5C93D94A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		475FF8E3D7B465E836FD7758 /* muteki.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = muteki.wav; sourceTree = "<group>"; };
+		55A240ECB7BF3D72A01AE1DD /* TreatArrivalSummaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TreatArrivalSummaryView.swift; sourceTree = "<group>"; };
+		6335AA2AAFD468E88041BCB0 /* ComboDisplayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComboDisplayView.swift; sourceTree = "<group>"; };
+		728361B5FC6186BEBE2886A7 /* videoplayback.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = videoplayback.mp4; sourceTree = "<group>"; };
+		7D508D938ADAFE8139B406E5 /* complete.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = complete.mp3; sourceTree = "<group>"; };
+		7F48DD59A011635CFFC5DDAF /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		9ACE812F669A4433C93D5FF6 /* Collectible.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Collectible.swift; sourceTree = "<group>"; };
+		9F19304D1CF9A394287770AA /* BombEffectView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BombEffectView.swift; sourceTree = "<group>"; };
+		AC0B3FB94342B2EEEE5894FA /* TXUntensha.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TXUntensha.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B0A05342FC0BE4C7A6529724 /* Station.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Station.swift; sourceTree = "<group>"; };
+		B2CF9E9335E8EB67EBBB9DD9 /* gearchange.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = gearchange.mp3; sourceTree = "<group>"; };
+		B6AD8CBD4B2E9028DE6E339A /* SuperSpeedEffectView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SuperSpeedEffectView.swift; sourceTree = "<group>"; };
+		CEC5655249BD3D455B267FE1 /* get.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = get.mp3; sourceTree = "<group>"; };
+		CF8392D3F56C3DEB07F9C7E4 /* door.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = door.mp3; sourceTree = "<group>"; };
+		D40B573FA22FB5DFFF1C6584 /* explosion.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = explosion.mp3; sourceTree = "<group>"; };
+		D8C65E351BC9CE6C072FB769 /* TrainDriverModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainDriverModel.swift; sourceTree = "<group>"; };
+		E94DD6C1890A537E5645507C /* PlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerView.swift; sourceTree = "<group>"; };
+		E9A7450F3EC7DAC0E7828E3C /* TXUntenshaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TXUntenshaApp.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		5162EB97B03FA8DFEDBD0A46 /* TXUntensha */ = {
+			isa = PBXGroup;
+			children = (
+				36B8C0FAD230E3FF5C93D94A /* Assets.xcassets */,
+				9F19304D1CF9A394287770AA /* BombEffectView.swift */,
+				9ACE812F669A4433C93D5FF6 /* Collectible.swift */,
+				6335AA2AAFD468E88041BCB0 /* ComboDisplayView.swift */,
+				7D508D938ADAFE8139B406E5 /* complete.mp3 */,
+				7F48DD59A011635CFFC5DDAF /* ContentView.swift */,
+				CF8392D3F56C3DEB07F9C7E4 /* door.mp3 */,
+				D40B573FA22FB5DFFF1C6584 /* explosion.mp3 */,
+				B2CF9E9335E8EB67EBBB9DD9 /* gearchange.mp3 */,
+				CEC5655249BD3D455B267FE1 /* get.mp3 */,
+				475FF8E3D7B465E836FD7758 /* muteki.wav */,
+				03CF021E4EC2B2E13E7E2373 /* NotchControl.swift */,
+				E94DD6C1890A537E5645507C /* PlayerView.swift */,
+				B0A05342FC0BE4C7A6529724 /* Station.swift */,
+				B6AD8CBD4B2E9028DE6E339A /* SuperSpeedEffectView.swift */,
+				D8C65E351BC9CE6C072FB769 /* TrainDriverModel.swift */,
+				55A240ECB7BF3D72A01AE1DD /* TreatArrivalSummaryView.swift */,
+				E9A7450F3EC7DAC0E7828E3C /* TXUntenshaApp.swift */,
+				728361B5FC6186BEBE2886A7 /* videoplayback.mp4 */,
+			);
+			path = TXUntensha;
+			sourceTree = "<group>";
+		};
+		7D5606F31C714160928BDC22 = {
+			isa = PBXGroup;
+			children = (
+				5162EB97B03FA8DFEDBD0A46 /* TXUntensha */,
+				938CD958F97D77F2D3407B5F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		938CD958F97D77F2D3407B5F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AC0B3FB94342B2EEEE5894FA /* TXUntensha.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		07530EFBDAA341ACA0A4EB0C /* TXUntensha */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 20648CD64540C7DFB8B6822F /* Build configuration list for PBXNativeTarget "TXUntensha" */;
+			buildPhases = (
+				BC863B048D87FE82998C27A1 /* Sources */,
+				75058E2ECC22F526B142C47E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TXUntensha;
+			packageProductDependencies = (
+			);
+			productName = TXUntensha;
+			productReference = AC0B3FB94342B2EEEE5894FA /* TXUntensha.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8D93140362E90D86136B9654 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					07530EFBDAA341ACA0A4EB0C = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = A5783FD276CEC729C5AA8D2E /* Build configuration list for PBXProject "TXUntensha" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 7D5606F31C714160928BDC22;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 938CD958F97D77F2D3407B5F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				07530EFBDAA341ACA0A4EB0C /* TXUntensha */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		75058E2ECC22F526B142C47E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7764665A09930306433DE7B6 /* Assets.xcassets in Resources */,
+				D4E10FCA456F1BF750B52E98 /* complete.mp3 in Resources */,
+				58C003D53A9424F0D5C91034 /* door.mp3 in Resources */,
+				792842DEB425CC3507787E61 /* explosion.mp3 in Resources */,
+				D4925CC23A8FE26CB3395EE9 /* gearchange.mp3 in Resources */,
+				ED4AF05D8F0488F97279CB14 /* get.mp3 in Resources */,
+				A0E72B73DA16C8BF97787DD0 /* muteki.wav in Resources */,
+				740DC4837C1BC83B32B82448 /* videoplayback.mp4 in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BC863B048D87FE82998C27A1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				486F92EFAF94DE81F6DF70A9 /* BombEffectView.swift in Sources */,
+				70B54838B0999CD890F83144 /* Collectible.swift in Sources */,
+				F2B56BDB5334C6BBE7ADA7C1 /* ComboDisplayView.swift in Sources */,
+				8D77816D9CA545A975785C50 /* ContentView.swift in Sources */,
+				50DCAF97F3C7673E51721103 /* NotchControl.swift in Sources */,
+				744721CDDB87D6FFDED674DF /* PlayerView.swift in Sources */,
+				A662514C13647964859ADE4F /* Station.swift in Sources */,
+				EB99C412F46D0670570B05B1 /* SuperSpeedEffectView.swift in Sources */,
+				16C4991492B4214EBC226671 /* TXUntenshaApp.swift in Sources */,
+				48D6B2638FC04F16B84F7F74 /* TrainDriverModel.swift in Sources */,
+				FBC82E128D2CAD7A274212B1 /* TreatArrivalSummaryView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		31E5DFAD9DC4F5C1DF9C7882 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "しきしろTX";
+				INFOPLIST_KEY_LSRequiresIPhoneOS = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		4FB374F3ED496063A8E9FD40 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = UMS95NYGUN;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UIStatusBarHidden = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = local.family.TXUntensha;
+				PRODUCT_NAME = TXUntensha;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9FD02ED7B6182CC552180F4F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "しきしろTX";
+				INFOPLIST_KEY_LSRequiresIPhoneOS = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BB7E71C0009A407A1CF55784 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = UMS95NYGUN;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UIStatusBarHidden = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = local.family.TXUntensha;
+				PRODUCT_NAME = TXUntensha;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		20648CD64540C7DFB8B6822F /* Build configuration list for PBXNativeTarget "TXUntensha" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4FB374F3ED496063A8E9FD40 /* Debug */,
+				BB7E71C0009A407A1CF55784 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A5783FD276CEC729C5AA8D2E /* Build configuration list for PBXProject "TXUntensha" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9FD02ED7B6182CC552180F4F /* Debug */,
+				31E5DFAD9DC4F5C1DF9C7882 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 8D93140362E90D86136B9654 /* Project object */;
+}
